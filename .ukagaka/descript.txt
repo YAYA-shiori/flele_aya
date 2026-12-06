@@ -6,6 +6,6 @@ sakura.name,flele
 has_terms,0
 craftman,FLELE原作+YAYA開発PJ
 craftmanurl,https://github.com/YAYA-shiori/flele_aya
-languages,ja,en
+languages,Japanese,English
 homeurl,https://yaya-shiori.github.io/flele_aya/
 tags,all-ages,original,tool,音楽プレイヤー

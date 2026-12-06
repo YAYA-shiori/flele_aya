@@ -74,6 +74,7 @@
 - `updates2.dau` と `updates.txt` は作らず、コミットもしない（`.gitignore` で除外してある）。`delete.txt` は手で書く。配布しているファイル（フォルダを含む。例: `ghost/master/dic/system`）は書かない。
 - nar の固定の URL は `https://github.com/YAYA-shiori/flele_aya/releases/latest/download/flele_aya.nar` と `.../flele_balloon2.nar`。
 - `flele_balloon/` は同梱バルーン（`install.txt` の `balloon.directory`）。`flele_balloon2/` は単独で配るバルーンで、独自の `install.txt` を持つ。どちらもゴーストの nar と更新には入れず（`.narignore`、`.updateignore`）、`descript.txt` の `homeurl`（`https://yaya-shiori.github.io/flele_aya/flele_balloon/`、`.../flele_balloon2/`）から別に更新される。更新ファイルは `build-site.ps1` が作る。`flele_balloon2` は `build-site.ps1` の `-StandaloneBalloons` に書いてあり、独自の nar（`flele_balloon2.nar`）も作る。
+- `.ukagaka/` は Web アプリ向けの metainfo（metainfo-standard）。nar とネットワーク更新に**含める**（規格の推奨。`.narignore` で除外しない）。`.ukagaka/descript.txt` の `uuid` は、ghost の `descript.txt` の `metainfo`（`https://raw.githubusercontent.com/YAYA-shiori/flele_aya/main/.ukagaka/`）の文字列から決まるので、この URL を変えたら `uuid` も作り直す。`languages` は英語名（`Japanese,English`）で書く。`upload-pages-artifact` は、隠しフォルダ `.ukagaka/` を落とす v4 にしない（v3 のまま）。
 - `cmd_flele.nar` `cmd_to_flele.nar` は caramelldansen 用のおまけ（リポジトリの raw から配る。nar と更新には入れない）。
 - 旧 URL（`https://raw.githubusercontent.com/YAYA-shiori/flele_aya/main/`）から更新する利用者を新しい URL へ移すため、ルートと `flele_balloon/`、`flele_balloon2/` に固定の `updates2.dau` をコミットしてある（`.gitignore` の対象なので `git add -f` で追加した）。
     - 載せているのは、新しい homeurl を運ぶファイル（ルートは `core.dic`、バルーンは `descript.txt`）と、ルートの `delete.txt` だけ。

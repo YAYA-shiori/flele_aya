@@ -20,8 +20,8 @@ tamac.exe
 /.narignore
 /.updateignore
 
-# metainfo for web apps (read from raw.githubusercontent.com; not shipped in the nar or in network updates)
-/.ukagaka/
+# NOTE: /.ukagaka/ (metainfo for web apps) is NOT excluded. The metainfo standard recommends shipping it in the nar
+# and in network updates, so that apps on the user's PC can read it without the network.
 
 # git metadata (ghost/master/dic/system is a plain folder in the nar, not a submodule)
 .git

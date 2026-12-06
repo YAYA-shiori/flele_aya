@@ -7,10 +7,12 @@
       - the update files = tracked files that .updateignore does not exclude
                            (.updateignore starts from .narignore with "include:" and may re-include files)
     and writes this layout under -OutDir, which is what "homeurl" points to:
-      shiories.nar            the archive (name from "directory" in install.txt)
+      flele_aya.nar           the archive (name from "directory" in install.txt)
       updates2.dau            network update list  (path, MD5, size, date)
       updates.txt             the same list in the older text format
       delete.txt, ghost/..., shell/ ...  the files in the list, at the same relative paths
+                              (.ukagaka/, the metainfo folder, is one of them: .narignore and .updateignore do not
+                              exclude it, so it is in the nar and published under <homeurl>.ukagaka/ as well)
       <balloon>/updates2.dau, updates.txt and the balloon files
                               for each balloon bundled by install.txt (balloon.directory); the balloon is not
                               in the update files of the ghost, and its descript.txt has its own "homeurl"
